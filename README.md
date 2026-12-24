@@ -29,5 +29,5 @@
 
 <p>
   <a href="https://t.me/Marksovich_a"><img src="assets/badges/telegram.svg" alt="Telegram: @Marksovich_a"></a>
-  <a href="mailto:alibekpirnafasov556@gmail.com"><img src="assets/badges/email.svg" alt="Email: alibekpirnafasov556@gmail.com"></a>
+  <a href="mailto:alibekpirnafasov557@gmail.com"><img src="assets/badges/mail.svg" alt="Email: alibekpirnafasov557@gmail.com"></a>
 </p>
