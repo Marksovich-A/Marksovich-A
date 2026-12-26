@@ -1,4 +1,4 @@
-## Nimalarni bilaman
+## Skills
 
 <p>
   <img src="assets/badges/html.svg" alt="HTML">
@@ -18,14 +18,14 @@
   <img src="assets/badges/capacitor.svg" alt="Capacitor">
 </p>
 
-**Hozir o'rganyapman**
+**Currently learning**
 
 <p>
   <img src="assets/badges/typescript.svg" alt="TypeScript">
   <img src="assets/badges/sql.svg" alt="SQL">
 </p>
 
-## Aloqa
+## Contact
 
 <p>
   <a href="https://t.me/Marksovich_a"><img src="assets/badges/telegram.svg" alt="Telegram: @Marksovich_a"></a>
